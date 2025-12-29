@@ -1,0 +1,331 @@
+[
+  {
+    "input": "Artificial Intelligence enables computers to perform tasks that normally require human intelligence, such as learning, reasoning, and problem-solving.",
+    "summary": "Artificial Intelligence allows computers to perform tasks that require human-like intelligence."
+  },
+  {
+    "input": "Machine Learning is a branch of AI that focuses on creating systems that learn from data and improve performance over time.",
+    "summary": "Machine Learning enables systems to learn from data and improve automatically."
+  },
+  {
+    "input": "Deep Learning is a subset of machine learning that uses multi-layered neural networks to process complex data.",
+    "summary": "Deep Learning uses multi-layer neural networks to process complex data."
+  },
+  {
+    "input": "Natural Language Processing allows computers to understand, interpret, and generate human language.",
+    "summary": "Natural Language Processing enables computers to work with human language."
+  },
+  {
+    "input": "Text summarization reduces long documents into shorter versions while retaining key information.",
+    "summary": "Text summarization shortens content while preserving important details."
+  },
+  {
+    "input": "Supervised learning trains models using labeled datasets to predict known outcomes.",
+    "summary": "Supervised learning uses labeled data to train prediction models."
+  },
+  {
+    "input": "Unsupervised learning identifies hidden patterns in data without labeled outputs.",
+    "summary": "Unsupervised learning finds patterns in unlabeled data."
+  },
+  {
+    "input": "Reinforcement learning teaches agents to make decisions by rewarding desired actions.",
+    "summary": "Reinforcement learning trains agents using rewards for correct actions."
+  },
+  {
+    "input": "A neural network is a computational model inspired by the structure of the human brain.",
+    "summary": "A neural network is a brain-inspired computational model."
+  },
+  {
+    "input": "Overfitting occurs when a model learns training data too well and performs poorly on new data.",
+    "summary": "Overfitting causes poor performance on unseen data."
+  },
+
+  {
+    "input": "Underfitting happens when a model is too simple to capture underlying patterns in data.",
+    "summary": "Underfitting occurs when a model fails to learn data patterns."
+  },
+  {
+    "input": "Data preprocessing involves cleaning and transforming raw data into a usable format.",
+    "summary": "Data preprocessing prepares raw data for analysis."
+  },
+  {
+    "input": "Feature engineering improves model performance by selecting and transforming relevant features.",
+    "summary": "Feature engineering enhances model performance using better features."
+  },
+  {
+    "input": "A dataset is a structured collection of data used for training and testing models.",
+    "summary": "A dataset is a structured collection of data."
+  },
+  {
+    "input": "Cross-validation evaluates model performance by splitting data into multiple training and testing sets.",
+    "summary": "Cross-validation assesses model performance using multiple data splits."
+  },
+  {
+    "input": "Accuracy measures how often a model makes correct predictions.",
+    "summary": "Accuracy shows how often predictions are correct."
+  },
+  {
+    "input": "Precision indicates how many predicted positive results are actually correct.",
+    "summary": "Precision measures correctness of positive predictions."
+  },
+  {
+    "input": "Recall measures how many actual positive cases are correctly identified.",
+    "summary": "Recall measures how many positives are correctly identified."
+  },
+  {
+    "input": "F1 score balances precision and recall into a single metric.",
+    "summary": "F1 score combines precision and recall."
+  },
+  {
+    "input": "A confusion matrix visualizes prediction results of a classification model.",
+    "summary": "A confusion matrix shows classification prediction results."
+  },
+
+  {
+    "input": "Flask is a lightweight Python framework for building web applications and APIs.",
+    "summary": "Flask is a lightweight Python web framework."
+  },
+  {
+    "input": "FastAPI is a modern Python framework designed for fast API development.",
+    "summary": "FastAPI is a fast framework for building APIs in Python."
+  },
+  {
+    "input": "Spring Boot simplifies Java application development with auto-configuration features.",
+    "summary": "Spring Boot simplifies Java application development."
+  },
+  {
+    "input": "REST APIs enable communication between client and server using HTTP methods.",
+    "summary": "REST APIs allow client-server communication over HTTP."
+  },
+  {
+    "input": "JWT is used for secure and stateless authentication in web applications.",
+    "summary": "JWT provides secure and stateless authentication."
+  },
+  {
+    "input": "A database stores structured data for efficient access and management.",
+    "summary": "A database stores and manages structured data."
+  },
+  {
+    "input": "SQL is used to query and manage relational databases.",
+    "summary": "SQL manages and queries relational databases."
+  },
+  {
+    "input": "NoSQL databases handle unstructured or semi-structured data efficiently.",
+    "summary": "NoSQL databases manage unstructured data."
+  },
+  {
+    "input": "React is a JavaScript library for building component-based user interfaces.",
+    "summary": "React is used to build component-based user interfaces."
+  },
+  {
+    "input": "State management helps manage data flow across application components.",
+    "summary": "State management controls data flow in applications."
+  },
+
+  {
+    "input": "Version control systems help track changes in source code over time.",
+    "summary": "Version control tracks changes in code."
+  },
+  {
+    "input": "Git is a distributed version control system widely used in software development.",
+    "summary": "Git is a distributed version control system."
+  },
+  {
+    "input": "Docker packages applications and dependencies into containers for portability.",
+    "summary": "Docker packages applications into portable containers."
+  },
+  {
+    "input": "Cloud computing provides on-demand access to computing resources.",
+    "summary": "Cloud computing offers on-demand computing resources."
+  },
+  {
+    "input": "CI/CD automates software testing and deployment processes.",
+    "summary": "CI/CD automates testing and deployment."
+  },
+  {
+    "input": "Cybersecurity focuses on protecting systems and data from digital attacks.",
+    "summary": "Cybersecurity protects systems from digital threats."
+  },
+  {
+    "input": "Encryption secures data by converting it into unreadable formats.",
+    "summary": "Encryption secures data by encoding it."
+  },
+  {
+    "input": "Authentication verifies the identity of a user or system.",
+    "summary": "Authentication verifies user identity."
+  },
+  {
+    "input": "Authorization controls access to system resources.",
+    "summary": "Authorization manages access permissions."
+  },
+  {
+    "input": "Logging helps monitor application behavior and errors.",
+    "summary": "Logging tracks application events and errors."
+  },
+
+  {
+    "input": "Monitoring systems track application performance and health.",
+    "summary": "Monitoring tracks system performance."
+  },
+  {
+    "input": "Scalability ensures systems can handle increasing workloads.",
+    "summary": "Scalability allows systems to handle growth."
+  },
+  {
+    "input": "Load balancing distributes traffic across multiple servers.",
+    "summary": "Load balancing distributes network traffic."
+  },
+  {
+    "input": "Caching improves performance by storing frequently accessed data.",
+    "summary": "Caching improves performance using stored data."
+  },
+  {
+    "input": "APIs allow different software systems to communicate with each other.",
+    "summary": "APIs enable communication between software systems."
+  },
+  {
+    "input": "Microservices architecture breaks applications into independent services.",
+    "summary": "Microservices split applications into independent services."
+  },
+  {
+    "input": "Unit testing verifies individual components of an application.",
+    "summary": "Unit testing checks individual components."
+  },
+  {
+    "input": "Integration testing ensures components work together correctly.",
+    "summary": "Integration testing verifies component interaction."
+  },
+  {
+    "input": "Agile development focuses on iterative and flexible software delivery.",
+    "summary": "Agile development emphasizes iterative delivery."
+  },
+  {
+    "input": "Documentation explains system design and usage for developers and users.",
+    "summary": "Documentation explains system design and usage."
+  },
+  {
+    "input": "Artificial Intelligence has rapidly evolved from a research-focused discipline into a core component of modern technology. Today, AI systems are used in healthcare to assist with diagnosis, in finance to detect fraud, and in education to personalize learning experiences. These systems rely heavily on data, algorithms, and computational power to function effectively. Despite its benefits, AI adoption also raises concerns about privacy, bias, and ethical responsibility, making governance and transparency essential.",
+    "summary": "Artificial Intelligence is widely used across industries but requires ethical and transparent adoption."
+  },
+  {
+    "input": "Machine Learning enables computers to improve their performance by learning from data rather than following hard-coded rules. It plays a critical role in recommendation systems, predictive analytics, and automation. As data volume increases, machine learning models become more accurate, but they also require careful validation to avoid bias and incorrect predictions.",
+    "summary": "Machine Learning improves system performance using data but requires careful validation."
+  },
+  {
+    "input": "Deep Learning models use multiple layers of neural networks to analyze complex data patterns. These models are especially effective in areas such as image recognition, speech processing, and natural language understanding. However, deep learning systems are computationally expensive and often lack interpretability, making them harder to explain and debug.",
+    "summary": "Deep Learning excels at complex tasks but is resource-intensive and difficult to interpret."
+  },
+  {
+    "input": "Natural Language Processing focuses on enabling computers to understand and generate human language. It is widely used in chatbots, search engines, and text summarization tools. NLP systems must handle ambiguity, context, and linguistic diversity, which makes building accurate language models challenging.",
+    "summary": "Natural Language Processing enables language understanding but faces challenges with ambiguity and context."
+  },
+  {
+    "input": "Text summarization helps reduce large volumes of information into concise representations. It is especially useful for students, researchers, and professionals who need quick insights from long documents. Effective summarization systems must preserve meaning while eliminating redundancy and irrelevant details.",
+    "summary": "Text summarization condenses information while preserving key meaning."
+  },
+
+  {
+    "input": "Data preprocessing is a crucial step in any machine learning pipeline. It involves cleaning missing values, removing duplicates, normalizing numerical features, and encoding categorical data. Poor preprocessing can significantly degrade model performance regardless of algorithm quality.",
+    "summary": "Data preprocessing prepares clean and usable data for machine learning models."
+  },
+  {
+    "input": "Feature engineering focuses on selecting and transforming input variables to improve model accuracy. Domain knowledge plays a key role in identifying meaningful features. Well-engineered features often contribute more to model success than algorithm selection.",
+    "summary": "Feature engineering improves model accuracy through meaningful data representation."
+  },
+  {
+    "input": "Overfitting occurs when a model learns noise and patterns specific to training data, leading to poor generalization. Techniques such as regularization, cross-validation, and early stopping are commonly used to mitigate this issue.",
+    "summary": "Overfitting reduces generalization and can be controlled using validation techniques."
+  },
+  {
+    "input": "Underfitting happens when a model is too simple to capture relationships in data. This results in poor performance on both training and test datasets. Increasing model complexity or improving features can help address underfitting.",
+    "summary": "Underfitting occurs when models are too simple to learn data patterns."
+  },
+  {
+    "input": "Model evaluation metrics such as accuracy, precision, recall, and F1-score help assess predictive performance. Choosing the correct metric depends on the problem domain, especially in cases of class imbalance.",
+    "summary": "Evaluation metrics help measure and compare model performance."
+  },
+
+  {
+    "input": "Flask is a micro web framework that allows developers to build lightweight web applications quickly. It provides flexibility and simplicity, making it suitable for small to medium-sized projects and API development.",
+    "summary": "Flask is a flexible and lightweight framework for web applications."
+  },
+  {
+    "input": "FastAPI is designed for building high-performance APIs using Python. It supports asynchronous operations and automatic API documentation, making it popular for modern backend services.",
+    "summary": "FastAPI enables fast and efficient API development in Python."
+  },
+  {
+    "input": "Spring Boot streamlines Java application development by offering embedded servers and auto-configuration. It reduces boilerplate code and simplifies deployment for enterprise applications.",
+    "summary": "Spring Boot simplifies Java development with auto-configuration and embedded servers."
+  },
+  {
+    "input": "RESTful APIs follow a stateless communication model and use standard HTTP methods. They are widely used to enable interaction between frontend and backend systems in web applications.",
+    "summary": "REST APIs enable stateless communication between frontend and backend systems."
+  },
+  {
+    "input": "JWT authentication allows secure user sessions without storing server-side state. Tokens contain encoded user information and are validated with cryptographic signatures.",
+    "summary": "JWT provides secure and stateless authentication using tokens."
+  },
+
+  {
+    "input": "Databases store and manage structured data efficiently. Relational databases use tables and schemas, while NoSQL databases offer flexibility for unstructured data.",
+    "summary": "Databases manage structured and unstructured data efficiently."
+  },
+  {
+    "input": "SQL is used to query, insert, update, and delete data in relational databases. It provides powerful tools for data aggregation and analysis.",
+    "summary": "SQL is used to manage and query relational database data."
+  },
+  {
+    "input": "NoSQL databases are designed for scalability and flexibility. They are commonly used in distributed systems and big data applications.",
+    "summary": "NoSQL databases support scalable and flexible data storage."
+  },
+  {
+    "input": "React enables developers to build dynamic user interfaces using reusable components. Its virtual DOM improves rendering performance in large applications.",
+    "summary": "React supports efficient UI development with reusable components."
+  },
+  {
+    "input": "State management ensures consistent data flow across application components. Poor state handling can lead to bugs and unpredictable behavior.",
+    "summary": "State management maintains consistent data flow in applications."
+  },
+
+  {
+    "input": "Version control systems help teams track code changes and collaborate effectively. They provide rollback capabilities and maintain code history.",
+    "summary": "Version control enables code tracking and team collaboration."
+  },
+  {
+    "input": "Git is a distributed version control system that allows multiple developers to work independently. It is widely adopted due to its flexibility and performance.",
+    "summary": "Git is a widely used distributed version control system."
+  },
+  {
+    "input": "Docker packages applications into containers along with dependencies. This ensures consistency across development, testing, and production environments.",
+    "summary": "Docker ensures application consistency using containers."
+  },
+  {
+    "input": "Cloud computing provides scalable resources over the internet. Organizations use cloud platforms to reduce infrastructure costs and improve availability.",
+    "summary": "Cloud computing offers scalable and cost-effective resources."
+  },
+  {
+    "input": "CI/CD pipelines automate testing and deployment, reducing manual errors. They help teams release software faster and more reliably.",
+    "summary": "CI/CD automates testing and deployment processes."
+  },
+
+  {
+    "input": "Cybersecurity involves protecting systems from unauthorized access and attacks. As digital threats increase, security practices become essential for data protection.",
+    "summary": "Cybersecurity protects systems and data from digital threats."
+  },
+  {
+    "input": "Encryption converts readable data into an unreadable format to prevent unauthorized access. It is essential for securing sensitive information.",
+    "summary": "Encryption secures data by preventing unauthorized access."
+  },
+  {
+    "input": "Authentication verifies the identity of users accessing a system. It is a fundamental security mechanism in applications.",
+    "summary": "Authentication verifies user identity in systems."
+  },
+  {
+    "input": "Authorization determines what actions a user can perform after authentication. It helps enforce access control policies.",
+    "summary": "Authorization controls user access to system resources."
+  },
+  {
+    "input": "Logging records application events and errors. Logs are essential for debugging and monitoring system health.",
+    "summary": "Logging helps monitor and debug applications."
+  }
+]
