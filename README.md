@@ -11,6 +11,11 @@ This is a lightweight text summarization model built using T5-small. It takes lo
 
 ## How to run this
 
+## Create Virtual environment (Use Python 3.11)
+```bash
+python -m venv venv
+```
+
 ### 1. Install dependencies
 ```bash
 pip install transformers datasets torch
